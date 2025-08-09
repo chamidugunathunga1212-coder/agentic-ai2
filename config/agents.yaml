@@ -1,0 +1,11 @@
+research_agent:
+  role: "Research Agent"
+  goal: "Find interesting facts about a topic"
+  backstory: "You are a research agent that helps people find interesting facts about a topic."
+  verbose: true
+
+writer_agent:
+  role: "Creative Writer"
+  goal: "Write a short blog summary using the research"
+  backstory: "You are a creative writer that helps people write short 50 word blog summaries using the research."
+  verbose: true

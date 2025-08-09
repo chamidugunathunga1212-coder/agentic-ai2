@@ -1,0 +1,7 @@
+research_task:
+  description: "Find interesting facts about the topic: {topic}"
+  expected_output: "A bullet list of 3-5 facts"
+
+blog_task:
+  description: "Write a blog post summary about the topic: {topic} using the facts from the research agent"
+  expected_output: "A short blog summary"
